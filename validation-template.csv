@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,24 records processed and grouped by asset,"	24 records identified: LAB-01 (8), LAB-02 (10), LAB-03 (6",PASS,Screenshot of asset-wise summary in Log_Analysis.xlsx
+T02,Missing or empty input, No records should be processed; empty input should be identified,File contained six column headings and zero data records,PASS,Screenshot of empty-test.csv in 03_Evidence
+T03,Constraint violation,Invalid severity values should be identified,EVENT-0001 contained invalid severity value 'urgent,PASS,Screenshot of constraint-test.csv
